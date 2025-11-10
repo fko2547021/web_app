@@ -1,0 +1,61 @@
+# Python 
+
+__pycache__/ 
+
+*.py[cod] 
+
+*.so 
+
+ 
+
+# Virtual environments 
+
+venv/ 
+
+env/ 
+
+Scripts/ 
+
+pyenv.cfg 
+
+ 
+
+# Django 
+
+db.sqlite3 
+
+*.log 
+
+media/ 
+
+staticfiles/ 
+
+*.pot 
+
+ 
+
+# VSCode 
+
+.vscode/ 
+
+ 
+
+# OS 
+
+.DS_Store 
+
+Thumbs.db 
+
+ 
+
+# 環境変数ファイル 
+
+.env 
+
+仮想環境フォルダ名が異なる場合（例：envなど）は、その名前も追記してください。 
+
+図形 
+
+ 
+
+ 
